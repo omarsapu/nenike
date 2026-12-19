@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Портфолио — веб-разработчик и дизайнер</title>
+    <meta
+      name="description"
+      content="Портфолио: сертификаты, работы, стек технологий и контакты."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <!-- ================= Header ================= -->
+    <header class="site-header">
+      <a class="logo" href="#home" aria-label="На главную">
+        <b>SAIFULA</b><span>Portfolio</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#certs">Сертификаты</a>
+        <a href="#works">Работы</a>
+        <a href="#stack">Стек</a>
+        <a href="#contacts">Контакты</a>
+        <a
+          class="nav-cta"
+          href="https://kwork.ru/user/USERNAME"
+          target="_blank"
+          rel="noopener"
+          >Связаться ↗</a
+        >
+      </nav>
+    </header>
+
+    <main>
+      <!-- ================= 01. ГЛАВНАЯ ================= -->
+      <section class="hero container" id="home">
+        <div class="hero-word" aria-hidden="true">PORTFOLIO</div>
+
+        <div class="hero-photo">
+          <!-- <img src="/y.png" alt="Моё фото" onerror="this.remove()" /> -->
+        </div>
+
+        <div class="hero-meta">
+          <p>
+            Добро пожаловать<br />в моё портфолио<span
+              >Дизайн · Код · Результат</span
+            >
+          </p>
+          <p>Веб-разработчик<br /><span>Открыт к проектам</span></p>
+        </div>
+
+        <div class="hero-footer">
+          <div class="socials">
+            <a
+              class="social social--kwork"
+              href="https://kwork.ru/user/sapuweb"
+              target="_blank"
+              rel="noopener"
+              aria-label="Kwork"
+              >K</a
+            >
+
+            <a
+              class="social"
+              href="https://profi.ru/profile/OmarovSM15"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram"
+            >
+              <svg viewBox="0 0 512 512" aria-hidden="true">
+                <use href="icon/social.svg#profi-ru"></use>
+              </svg>
+            </a>
+
+            <a
+              class="social"
+              href="https://t.me/sappuuo"
+              target="_blank"
+              rel="noopener"
+              aria-label="Telegram"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <use href="icon/social.svg#telegram"></use>
+              </svg>
+            </a>
+          </div>
+
+          <a class="scroll-hint" href="#certs">Листайте вниз</a>
+
+          <a
+            class="hero-handle"
+            href="https://t.me/USERNAME"
+            target="_blank"
+            rel="noopener"
+            >WK</a
+          >
+        </div>
+      </section>
+
+      <!-- ================= 02. СЕРТИФИКАТЫ ================= -->
+      <section class="section container" id="certs">
+        <div class="section-head reveal">
+          <h2 class="section-title">Сертификаты<br />и дипломы</h2>
+          <p class="section-note">
+            Обучение, курсы и подтверждённые навыки — всё, что стоит за моими
+            проектами.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <article class="cert reveal">
+            <div class="cert-thumb">
+              <img
+                src="images/cert-1.jpg"
+                alt="Сертификат 1"
+                loading="lazy"
+                onerror="this.remove()"
+              />
+              <span class="ph-label">Сертификат</span>
+            </div>
+            <div class="cert-body">
+              <span class="cert-year">2025</span>
+              <h3>Веб-разработка: полный курс</h3>
+              <p>Название школы / платформы</p>
+            </div>
+          </article>
+
+          <article class="cert reveal">
+            <div class="cert-thumb">
+              <img
+                src="images/cert-2.jpg"
+                alt="Сертификат 2"
+                loading="lazy"
+                onerror="this.remove()"
+              />
+              <span class="ph-label">Сертификат</span>
+            </div>
+            <div class="cert-body">
+              <span class="cert-year">2024</span>
+              <h3>UI/UX дизайн интерфейсов</h3>
+              <p>Название школы / платформы</p>
+            </div>
+          </article>
+
+          <article class="cert reveal">
+            <div class="cert-thumb">
+              <img
+                src="images/cert-3.jpg"
+                alt="Сертификат 3"
+                loading="lazy"
+                onerror="this.remove()"
+              />
+              <span class="ph-label">Сертификат</span>
+            </div>
+            <div class="cert-body">
+              <span class="cert-year">2024</span>
+              <h3>JavaScript с нуля до профи</h3>
+              <p>Название школы / платформы</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= 03. РАБОТЫ ================= -->
+      <section class="section container" id="works">
+        <div class="section-head reveal">
+          <span class="section-index">03</span>
+          <h2 class="section-title">Мои<br />работы</h2>
+          <p class="section-note">
+            Избранные проекты: лендинги, интернет-магазины и сайты-портфолио.
+          </p>
+        </div>
+
+        <div class="works-grid">
+          <a class="work reveal" href="#" target="_blank" rel="noopener">
+            <img
+              src="images/work-1.jpg"
+              alt="Проект 1"
+              loading="lazy"
+              onerror="this.remove()"
+            />
+            <div class="work-overlay">
+              <div>
+                <h3>Название проекта</h3>
+                <span>Landing page</span>
+              </div>
+              <span class="work-arrow">↗</span>
+            </div>
+          </a>
+
+          <a class="work reveal" href="#" target="_blank" rel="noopener">
+            <img
+              src="images/work-2.jpg"
+              alt="Проект 2"
+              loading="lazy"
+              onerror="this.remove()"
+            />
+            <div class="work-overlay">
+              <div>
+                <h3>Название проекта</h3>
+                <span>E-commerce</span>
+              </div>
+              <span class="work-arrow">↗</span>
+            </div>
+          </a>
+
+          <a class="work reveal" href="#" target="_blank" rel="noopener">
+            <img
+              src="images/work-3.jpg"
+              alt="Проект 3"
+              loading="lazy"
+              onerror="this.remove()"
+            />
+            <div class="work-overlay">
+              <div>
+                <h3>Название проекта</h3>
+                <span>Portfolio</span>
+              </div>
+              <span class="work-arrow">↗</span>
+            </div>
+          </a>
+
+          <a class="work reveal" href="#" target="_blank" rel="noopener">
+            <img
+              src="images/work-4.jpg"
+              alt="Проект 4"
+              loading="lazy"
+              onerror="this.remove()"
+            />
+            <div class="work-overlay">
+              <div>
+                <h3>Название проекта</h3>
+                <span>Web app</span>
+              </div>
+              <span class="work-arrow">↗</span>
+            </div>
+          </a>
+
+          <a class="work reveal" href="#" target="_blank" rel="noopener">
+            <img
+              src="images/work-5.jpg"
+              alt="Проект 5"
+              loading="lazy"
+              onerror="this.remove()"
+            />
+            <div class="work-overlay">
+              <div>
+                <h3>Название проекта</h3>
+                <span>Branding</span>
+              </div>
+              <span class="work-arrow">↗</span>
+            </div>
+          </a>
+
+          <a class="work reveal" href="#" target="_blank" rel="noopener">
+            <img
+              src="images/work-6.jpg"
+              alt="Проект 6"
+              loading="lazy"
+              onerror="this.remove()"
+            />
+            <div class="work-overlay">
+              <div>
+                <h3>Название проекта</h3>
+                <span>Landing page</span>
+              </div>
+              <span class="work-arrow">↗</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- ================= 04. СТЕК ================= -->
+      <section class="section container" id="stack">
+        <div class="section-head reveal">
+          <span class="section-index">04</span>
+          <h2 class="section-title">Мой стек<br />технологий</h2>
+          <p class="section-note">
+            Инструменты, с которыми я работаю каждый день — от идеи до запуска.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-col reveal">
+            <h3><em>01 / Frontend</em>Вёрстка</h3>
+            <ul>
+              <li>HTML5 <span>Expert</span></li>
+              <li>CSS3 / SCSS <span>Expert</span></li>
+              <li>JavaScript <span>Advanced</span></li>
+              <li>React <span>Advanced</span></li>
+            </ul>
+          </div>
+
+          <div class="stack-col reveal">
+            <h3><em>02 / Backend</em>Сервер</h3>
+            <ul>
+              <li>Node.js <span>Advanced</span></li>
+              <li>PHP <span>Intermediate</span></li>
+              <li>Python <span>Intermediate</span></li>
+              <li>MySQL <span>Intermediate</span></li>
+            </ul>
+          </div>
+
+          <div class="stack-col reveal">
+            <h3><em>03 / Design</em>Дизайн</h3>
+            <ul>
+              <li>Figma <span>Expert</span></li>
+              <li>Photoshop <span>Advanced</span></li>
+              <li>UI/UX <span>Advanced</span></li>
+              <li>Анимации <span>Intermediate</span></li>
+            </ul>
+          </div>
+
+          <div class="stack-col reveal">
+            <h3><em>04 / Tools</em>Инструменты</h3>
+            <ul>
+              <li>Git / GitHub <span>Advanced</span></li>
+              <li>VS Code <span>Expert</span></li>
+              <li>Webpack / Vite <span>Intermediate</span></li>
+              <li>Figma Dev Mode <span>Advanced</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 05. КОНТАКТЫ ================= -->
+      <section class="section container" id="contacts">
+        <div class="section-head reveal">
+          <span class="section-index">05</span>
+          <h2 class="section-title">Давайте<br />работать</h2>
+          <p class="section-note">
+            Расскажите о задаче — отвечу в течение дня и предложу решение.
+          </p>
+        </div>
+
+        <div class="contacts">
+          <a
+            class="contact reveal"
+            href="https://kwork.ru/user/USERNAME"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="contact-num">01</span>
+            <span class="contact-name">Kwork</span>
+            <span class="contact-meta">Заказать проект</span>
+            <span class="contact-arrow">↗</span>
+          </a>
+
+          <a
+            class="contact reveal"
+            href="https://instagram.com/USERNAME"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="contact-num">02</span>
+            <span class="contact-name">Instagram</span>
+            <span class="contact-meta">Смотреть работы</span>
+            <span class="contact-arrow">↗</span>
+          </a>
+
+          <a
+            class="contact reveal"
+            href="https://t.me/USERNAME"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="contact-num">03</span>
+            <span class="contact-name">Telegram</span>
+            <span class="contact-meta">Написать напрямую</span>
+            <span class="contact-arrow">↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year">2026</span> — Портфолио</span>
+      <span>Сделано с вниманием к деталям</span>
+      <a href="#home">Наверх ↑</a>
+    </footer>
+
+    <script>
+      // Появление секций при скролле
+      const items = document.querySelectorAll(".reveal");
+      const reduce = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+
+      if (reduce || !("IntersectionObserver" in window)) {
+        items.forEach((el) => el.classList.add("in"));
+      } else {
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("in");
+                io.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: "0px 0px -40px 0px" },
+        );
+
+        items.forEach((el) => io.observe(el));
+      }
+
+      // Год в футере
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

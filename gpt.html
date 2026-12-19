@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Портфолио веб-разработчика — проекты, навыки и контакты."
+    />
+    <title>Портфолио — Сайпула</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="gpt.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#home">S<span>.</span></a>
+      <nav class="nav">
+        <a href="#about">Обо мне</a>
+        <a href="#certificates">Дипломы</a>
+        <a href="#works">Работы</a>
+        <a href="#stack">Стек</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="header-contact" href="#contacts">Связаться <span>↗</span></a>
+    </header>
+
+    <main>
+      <!-- 1. Главный экран -->
+      <section class="hero container" id="home">
+        <div class="hero-word" aria-hidden="true">PORTFOLIO</div>
+
+        <div class="hero-bottom">
+          <div>
+            <p class="eyebrow">WEB DEVELOPER · WORDPRESS</p>
+            <h1>Сайпула<span>.</span></h1>
+            <p class="hero-description">
+              Создаю и дорабатываю сайты.<br />От идеи и вёрстки до готового
+              проекта.
+            </p>
+          </div>
+          <a class="scroll-link" href="#about">Листай вниз <span>↓</span></a>
+        </div>
+        <div class="hero-index">01 / 05</div>
+      </section>
+
+      <!-- 2. Обо мне и сертификаты -->
+      <section class="section about-section container" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">НЕМНОГО ОБО МНЕ</p>
+          <h2>Делаю сайты,<br /><span>которые работают.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            Я веб-разработчик. Верстаю сайты по макетам, работаю с WordPress и
+            помогаю превращать идеи в удобные веб-проекты.
+          </p>
+          <p>
+            В работе ценю аккуратность, понятную структуру и внимание к деталям.
+            Постоянно изучаю новые инструменты и развиваю свои навыки.
+          </p>
+        </div>
+        <div class="subheading" id="certificates">
+          <div>
+            <p class="eyebrow">ПОДТВЕРЖДЕНИЕ НАВЫКОВ</p>
+            <h3>Сертификаты <span>&</span> дипломы</h3>
+          </div>
+          <span class="counter">02 — ДОКУМЕНТЫ</span>
+        </div>
+        <div class="certificate-grid">
+          <!-- Дублируй .certificate-card для добавления документов -->
+          <a
+            class="certificate-card"
+            href="images/certificate-1-full.jpg"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img src="images/certificate-1.jpg" alt="Сертификат об обучении" />
+            <div>
+              <span>01</span>
+              <p>Название курса или сертификата</p>
+              <b>↗</b>
+            </div>
+          </a>
+          <a
+            class="certificate-card"
+            href="images/certificate-2-full.jpg"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img src="images/certificate-2.jpg" alt="Диплом об обучении" />
+            <div>
+              <span>02</span>
+              <p>Название курса или диплома</p>
+              <b>↗</b>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 3. Работы -->
+      <section class="section works-section container" id="works">
+        <div class="section-heading heading-row">
+          <div>
+            <p class="eyebrow">ИЗБРАННЫЕ ПРОЕКТЫ</p>
+            <h2>Мои <span>работы.</span></h2>
+          </div>
+          <p class="section-note">
+            Несколько проектов, над которыми<br />я работал.
+          </p>
+        </div>
+        <div class="works-grid">
+          <a
+            class="work-card work-large"
+            href="#"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <div class="work-image">
+              <img
+                src="images/project-1.jpg"
+                alt="Скриншот первого проекта"
+              /><span class="work-arrow">↗</span>
+            </div>
+            <div class="work-meta">
+              <div>
+                <p class="work-type">WORDPRESS · ELEMENTOR</p>
+                <h3>Название проекта</h3>
+              </div>
+              <span>01</span>
+            </div>
+          </a>
+          <a class="work-card" href="#" target="_blank" rel="noreferrer">
+            <div class="work-image">
+              <img
+                src="images/project-2.jpg"
+                alt="Скриншот второго проекта"
+              /><span class="work-arrow">↗</span>
+            </div>
+            <div class="work-meta">
+              <div>
+                <p class="work-type">HTML · CSS · JS</p>
+                <h3>Название проекта</h3>
+              </div>
+              <span>02</span>
+            </div>
+          </a>
+          <a class="work-card" href="#" target="_blank" rel="noreferrer">
+            <div class="work-image">
+              <img
+                src="images/project-3.jpg"
+                alt="Скриншот третьего проекта"
+              /><span class="work-arrow">↗</span>
+            </div>
+            <div class="work-meta">
+              <div>
+                <p class="work-type">WORDPRESS · ACF</p>
+                <h3>Название проекта</h3>
+              </div>
+              <span>03</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 4. Технологии -->
+      <section class="section stack-section container" id="stack">
+        <div class="section-heading">
+          <p class="eyebrow">ИНСТРУМЕНТЫ В РАБОТЕ</p>
+          <h2>Мой <span>стек.</span></h2>
+        </div>
+        <div class="stack-list">
+          <div class="stack-item">
+            <span>01</span>
+            <h3>HTML5</h3>
+            <p>Семантическая и понятная структура страниц</p>
+            <b>↗</b>
+          </div>
+          <div class="stack-item">
+            <span>02</span>
+            <h3>CSS3</h3>
+            <p>Адаптивная вёрстка и стилизация интерфейсов</p>
+            <b>↗</b>
+          </div>
+          <div class="stack-item">
+            <span>03</span>
+            <h3>JavaScript</h3>
+            <p>Основы JS и интерактивные элементы</p>
+            <b>↗</b>
+          </div>
+          <div class="stack-item">
+            <span>04</span>
+            <h3>WordPress</h3>
+            <p>Создание и настройка сайтов на CMS</p>
+            <b>↗</b>
+          </div>
+          <div class="stack-item">
+            <span>05</span>
+            <h3>PHP · ACF</h3>
+            <p>Работа с темами, полями и шаблонами</p>
+            <b>↗</b>
+          </div>
+          <div class="stack-item">
+            <span>06</span>
+            <h3>Figma · Git</h3>
+            <p>Работа с макетами и контроль версий</p>
+            <b>↗</b>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Контакты -->
+      <section class="section contacts-section container" id="contacts">
+        <p class="eyebrow">ЕСТЬ ИДЕЯ ИЛИ ПРОЕКТ?</p>
+        <h2>Давайте<br /><span>обсудим.</span></h2>
+        <p class="contacts-description">
+          Открыт к интересным проектам и предложениям о сотрудничестве.
+        </p>
+        <div class="contact-links">
+          <!-- Замени # на реальные ссылки на свои профили -->
+          <a href="#" target="_blank" rel="noreferrer"
+            ><span>Kwork</span><b>↗</b></a
+          >
+          <a href="#" target="_blank" rel="noreferrer"
+            ><span>Профи.ру</span><b>↗</b></a
+          >
+          <a href="#" target="_blank" rel="noreferrer"
+            ><span>Instagram</span><b>↗</b></a
+          >
+          <a href="https://t.me/your_username" target="_blank" rel="noreferrer"
+            ><span>Telegram</span><b>↗</b></a
+          >
+        </div>
+        <footer class="footer">
+          <a class="logo" href="#home">S<span>.</span></a>
+          <p>© 2026 · Сайпула. Все права защищены.</p>
+          <a href="#home">НАВЕРХ ↑</a>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
